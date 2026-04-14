@@ -1,0 +1,18 @@
+export const colors = {
+  bg: '#0f1419',
+  card: '#1a2332',
+  cardBorder: '#2d3a4f',
+  text: '#e8eef7',
+  textMuted: '#8b9cb3',
+  accent: '#3b82f6',
+  accentSoft: '#1e3a5f',
+  success: '#22c55e',
+  warning: '#eab308',
+  danger: '#ef4444',
+  statHp: '#ef4444',
+  statAtk: '#f97316',
+  statDef: '#eab308',
+  statSpa: '#6366f1',
+  statSpd: '#22c55e',
+  statSpe: '#ec4899',
+};
